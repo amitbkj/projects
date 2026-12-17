@@ -10,7 +10,7 @@ at Sun Microsystems in 1998.
 - Applications, advantages and disadvantages
 
 ## View the presentation
-[Open the PDF](Java-Ring-Presentation.pdf)
+[Open the PDF](JAVA-RING.pdf)
 
 ## Author
 Amit Sinha
